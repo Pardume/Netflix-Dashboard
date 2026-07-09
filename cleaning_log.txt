@@ -1,0 +1,10 @@
+Loaded raw dataset: 6234 rows x 12 columns
+Missing before: director=1969, cast=570, country=476, date_added=11, rating=10
+director/cast/country: filled with 'Unknown' (categorical, MNAR — mode imputation would fabricate)
+date_added: dropped 11 rows (0.18% — negligible loss, column needed for trend analysis)
+rating: 9 rows imputed with mode of same content type ({'Movie': 'TV-MA', 'TV Show': 'TV-MA'})
+Duplicates: 0 by show_id, 3 by (title,type,year) — removed 3
+date_added -> datetime; extracted year_added, month_added, duration_int, main_country, main_genre, content_age
+Movie duration IQR fences [42, 158] min -> 230 outliers (min 3, max 312). Kept & flagged: genuine shorts/epics, not errors.
+content_age: 9 negative values (pre-release listings) clipped to 0
+Saved cleaned dataset: 6220 rows x 20 columns -> data/netflix_cleaned.csv

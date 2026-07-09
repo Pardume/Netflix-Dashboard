@@ -1,0 +1,16 @@
+{
+  "total": 6220,
+  "movies": 4262,
+  "shows": 1958,
+  "countries": 72,
+  "genres": 42,
+  "median_movie_min": 98.0,
+  "pct_single_season": 67.46680286006129,
+  "top_genre": "International Movies",
+  "top_country": "United States",
+  "tvma_pct": 32.668810289389064,
+  "median_content_age_movie": 1.0,
+  "median_content_age_show": 1.0,
+  "peak_add_year": 2019,
+  "intl_movies_rank": "Top genre"
+}
